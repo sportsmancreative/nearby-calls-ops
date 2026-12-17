@@ -18,10 +18,10 @@ For Sarah and Lisa. This is the same job for every new Nearby Calls client and f
 6. **Paige.** Add the business in Paige. Monthly: normal plan. One-off: the **3-Day Optimization**. When Paige shows its suggestions, **copy them into Claude before you click Save.** Claude tells you what to keep, change or remove. Then save.
 7. **Hand edits in Google.** Claude gives you the list (categories, towns, hours, links, offer). You make them in the Google profile editor.
 8. **Photos (one-off).** Upload the client's photos to Claude. Claude renames, resizes and tags them and gives you a zip. Upload those to the Google profile.
-9. **Posts (one-off).** Claude writes 4–6 posts. Read them, then schedule them.
+9. **Posts (one-off).** Claude writes 6 posts. Read them, then schedule them.
 10. **Review link.** Send the client their review link and QR code.
 11. **Report.** Claude builds the PDF report. Read every page, then send it to Jordan to approve before it goes to the client.
-12. **Day 30 (one-off).** Run the same Local Falcon scan again. Claude makes a before/after page and a note offering the monthly plan.
+12. **Follow-up scan (one-off, a few weeks after).** Run the same Local Falcon scan again. Claude makes a before/after page and a note offering the monthly plan.
 
 ## Rules
 - Nothing goes to a client and nothing changes on their Google profile without you reading it first.

@@ -22,15 +22,15 @@ You're helping a non-technical teammate (Sarah or Lisa). Read `CLAUDE.md` for th
   python3 .claude/skills/nc-gbp-optimization/scripts/geotag_photos.py --in <photos> --out <out> \
     --business "<name>" --points "<lat>,<lng>,<Town>;..." --radius-miles 3 --keywords "<search 1>;<search 2>"
   ```
-  Give them the zip. Never say geotags help rankings (Google strips them on upload); call it tidy, keyword-named, right-sized photos.
-- **Posts** (one-offs, step 6): 4–6 posts, 150–300 words, plain and local, one idea each, ending with a clear next step. List them with suggested dates (weekly) and which photo goes with each. Show them; a person approves before anything is scheduled.
+  Give them the zip. On one-offs we post a few and the client gets the rest, so also write a short how-to for the client (Google profile > Add photo, one or two a week). Never say geotags help rankings (Google strips them on upload); call it tidy, keyword-named, right-sized photos.
+- **Posts** (one-offs, step 6): 6 posts, 150–300 words, plain and local, one idea each, ending with a clear next step. List them with suggested dates (weekly) and which photo goes with each. Show them; a person approves before anything is scheduled.
 - **Report** (step 8): build it from the client file.
   1. Copy `.claude/skills/nc-gbp-optimization/examples/report-example.json` to `clients/<slug>-files/report.json` and fill it with this client's real before/after. Set `type` to `monthly` or `one-off`. Remove sections that don't apply. Every number must match the client file.
   2. `python3 .claude/skills/nc-gbp-optimization/scripts/build_report.py clients/<slug>-files/report.json /tmp/report.html`
   3. `node .claude/skills/nc-gbp-optimization/scripts/render_pdf.js /tmp/report.html "/tmp/<Client> - Optimization Report.pdf"` (if `playwright` isn't found, try `NODE_PATH=$(npm root -g)` in front).
   4. Look at the PDF pages yourself (convert a page or two to images) before handing it over. Give them the PDF. Remind them Jordan approves reports for now.
   Tone, like Jordan's past reports: confident, plain, specific ("The profile had no description at all. It now has one built around..."). Lead with the biggest win, be honest about gaps (zero reviews = top priority), and give the client a short to-do list.
-- **Day 30** (one-offs): compare the two Local Falcon scans they give you, make a one-page before/after (same report tool, only `map_scan`, `summary`, `next_steps`), and draft the upsell note.
+- **Follow-up scan** (one-offs, a few weeks after the work): compare the two Local Falcon scans they give you, make a one-page before/after (same report tool, only `map_scan`, `summary`, `next_steps`), and draft the upsell note.
 
 ## Never
 - Never edit a Google profile, Paige, or send anything to a client yourself. A person clicks; anything client-facing gets a human yes first.

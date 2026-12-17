@@ -5,10 +5,10 @@ The up-front optimization is the same for every client. Only the ending changes:
 | | **Monthly Nearby Calls client** | **One-off optimization** (priced per client by Jordan, e.g. $397) |
 |---|---|---|
 | Paige plan | Regular monthly subscription | **3-Day Optimization** ($15, ends by itself after 3 days) |
-| Before/after map scan | Paige baseline report | **Local Falcon** scan now, same scan again at day 30 |
-| Photo geotagging | Paige handles it | **We do it** (Claude's photo tool) |
-| Ongoing posts | Paige keeps posting | **We write and schedule the next 4–6 posts** |
-| Review link | SC Review page + QR (see `reviews.md`) | Plain Google review link + QR |
+| Before/after map scan | Paige baseline report | **Local Falcon** scan now, same scan again a few weeks after the work is done |
+| Photo geotagging | Paige handles it (drips photos over time) | **We do it** (Claude's photo tool), post a few, give the client the rest with a how-to so they add them over the following weeks |
+| Ongoing posts | Paige keeps posting | **We write and schedule 6 posts** over the next several weeks; after that the client posts |
+| Review link | SC Review page + QR (see `reviews.md`) | Branded SC Review link + QR codes too; the link stays live for them. Automated review texts/emails are the $99/mo service, not included |
 | Report | "Initial Progress Report" | "Profile Optimization Report", then a short 30-day follow-up |
 
 Written Dec 2026 from Jordan's past reports (Waterman Truck Repair, AccuraTax, Irwin Benefit Consulting). Steps marked **(to confirm)** get filled in on the first real run.
@@ -84,7 +84,7 @@ Do these in the Google profile editor (search the business name on Google while 
 
 ## 6. Posts
 - **Monthly:** Paige runs the posting. Nothing else to do.
-- **One-off:** Claude writes 4–6 posts (one a week), each 150–300 words, tied to the main searches and the season, with a real photo and a **Call now** or **Learn more** button. Schedule them **(to confirm: in a GHL sub-account's Social Planner with their profile connected, or posted by hand each week from a calendar reminder)**. Paige's 3 days will publish 1–2 of its own; check they're fine.
+- **One-off:** Claude writes 6 posts (one a week), each 150–300 words, tied to the main searches and the season, with a real photo and a **Call now** or **Learn more** button. Schedule them **(to confirm: in a GHL sub-account's Social Planner with their profile connected, or posted by hand each week from a calendar reminder)**. Paige's 3 days will publish 1–2 of its own; check they're fine.
 
 ## 7. Reviews
 - Monthly: full review request setup, see `reviews.md`.
@@ -97,8 +97,8 @@ Do these in the Google profile editor (search the business name on Google while 
 
 ## 9. After
 - **Monthly:** client moves to normal ongoing work (`onboarding.md` step 7).
-- **One-off, day 30:** run the same Local Falcon scan (same search, grid, radius). Claude makes a one-page before/after and drafts a note offering the monthly plan. The one-off fee is for work already done; nothing is credited toward a monthly plan.
-- Decide with Jordan whether we stay a Manager on one-off profiles after day 30.
+- **One-off, a few weeks after the work is done:** run the same Local Falcon scan (same search, grid, radius). Claude makes a one-page before/after and drafts a note offering the monthly plan. The one-off fee is for work already done; nothing is credited toward a monthly plan.
+- Decide with Jordan whether we stay a Manager on one-off profiles after the follow-up scan.
 
 ## Lessons
 (Add anything learned on each run: a menu that moved, a Paige suggestion that keeps being wrong, a better client message.)
