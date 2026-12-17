@@ -2,7 +2,7 @@
 
 The up-front optimization is the same for every client. Only the ending changes:
 
-| | **Monthly Nearby Calls client** | **One-off optimization ($99)** |
+| | **Monthly Nearby Calls client** | **One-off optimization (price to confirm)** |
 |---|---|---|
 | Paige plan | Regular monthly subscription | **3-Day Optimization** ($15, ends by itself after 3 days) |
 | Before/after map scan | Paige baseline report | **Local Falcon** scan now, same scan again at day 30 |
@@ -96,7 +96,7 @@ Do these in the Google profile editor (search the business name on Google while 
 
 ## 9. After
 - **Monthly:** client moves to normal ongoing work (`onboarding.md` step 7).
-- **One-off, day 30:** run the same Local Falcon scan (same search, grid, radius). Claude makes a one-page before/after and drafts a note offering the monthly plan. **(to confirm with Jordan: guarantee wording and whether the $99 is credited toward the first month)**
+- **One-off, day 30:** run the same Local Falcon scan (same search, grid, radius). Claude makes a one-page before/after and drafts a note offering the monthly plan. **(to confirm with Jordan: one-off price, and whether any of it counts toward a monthly plan)**
 - Decide with Jordan whether we stay a Manager on one-off profiles after day 30.
 
 ## Lessons

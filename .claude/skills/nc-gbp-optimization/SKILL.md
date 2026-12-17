@@ -1,6 +1,6 @@
 ---
 name: nc-gbp-optimization
-description: Walk Sarah or Lisa through the up-front Google Business Profile optimization for a Nearby Calls client (new monthly client or a one-off $99 optimization), check Paige's suggestions, prepare geotagged photos, write posts, and build the client's PDF report. Use when someone says "optimize", "GBP", "Google profile", "Paige", "one-off", "tune-up", "photos", "report", or names a client getting an optimization.
+description: Walk Sarah or Lisa through the up-front Google Business Profile optimization for a Nearby Calls client (new monthly client or a one-off optimization), check Paige's suggestions, prepare geotagged photos, write posts, and build the client's PDF report. Use when someone says "optimize", "GBP", "Google profile", "Paige", "one-off", "photos", "report", or names a client getting an optimization.
 ---
 
 # Nearby Calls GBP optimization

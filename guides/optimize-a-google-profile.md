@@ -1,6 +1,6 @@
 # How to optimize a client's Google profile
 
-For Sarah and Lisa. This is the same job for every new Nearby Calls client and for one-off $99 optimizations. Claude does the research, writing, checking, photos and the report. You do the clicking and the sending.
+For Sarah and Lisa. This is the same job for every new Nearby Calls client and for one-off optimizations. Claude does the research, writing, checking, photos and the report. You do the clicking and the sending.
 
 ## Start it
 1. Open a new Claude session the same way as onboarding (see `start-an-onboarding.md`).
