@@ -11,7 +11,7 @@ The up-front optimization is the same for every client. Only the ending changes:
 | Review link | SC Review page + QR (see `reviews.md`) | Plain Google review link + QR |
 | Report | "Initial Progress Report" | "Profile Optimization Report", then a short 30-day follow-up |
 
-Written Dec 2026 from Jordan's past reports (Waterman Truck Repair, AccuraTax, Irwin Benefit Consulting). Steps marked **(to confirm)** get filled in on the first real run. Jordan will record his screen in Paige during that run, since Paige's setup screens only appear while onboarding a real business.
+Written Dec 2026 from Jordan's past reports (Waterman Truck Repair, AccuraTax, Irwin Benefit Consulting). Steps marked **(to confirm)** get filled in on the first real run.
 
 Who does what: a person (Sarah or Lisa) does every click in Google, Paige, Local Falcon and GHL. Claude researches, writes, checks, prepares photos and builds the report.
 
@@ -45,14 +45,35 @@ Send ONE message asking the client to approve:
 - Anything Claude flagged that it isn't sure they offer.
 
 ## 4. Paige (setup and recommendations)
-1. In Paige: **Businesses > Add business**, connect their profile, then pick the subscription: monthly, or **3-Day Optimization** for one-offs. Pay. **(to confirm: exact screens, from Jordan's recording)**
-2. Paige suggests a description, new services, service descriptions, attributes, social links and replies to unanswered reviews. **Before you click Save on anything, copy the suggestions (or screenshot them) into Claude.** Claude checks for:
-   - Services the client doesn't actually offer, or wouldn't want calls for
-   - Wrong towns, made-up claims (24/7, "licensed", "#1", years in business), keyword stuffing that reads badly
-   - For regulated work (insurance, Medicare, legal, medical, finance): nothing that promises outcomes or savings
-   - Duplicate or near-duplicate services
-   Claude gives back a simple keep / edit / remove list. Edit in Paige, then **Save**. Saving pushes the change straight to Google.
-3. Review replies: read Paige's drafts (Claude can check them), then approve. **On one-offs: older reviews only if the client said yes.**
+Based on Paige's own onboarding video (Dec 2025 version, youtu.be/IZTtOaif110). Settings marked **(our setting, to confirm)** are where Nearby Calls does it differently from Paige's defaults: our team uploads and approves things, not the client. Fix them in this file after Jordan's first real run.
+
+**4a. Add the business.** **Businesses > Add business**, connect their Google profile, pick the plan (monthly, or **3-Day Optimization** for one-offs) and pay.
+
+**4b. Setup wizard**
+1. **Logo:** check it's their real, current logo. Replace it if not.
+2. **Target keywords:** pick about 5 (max 10). Mix 1–2 hard ones with easier ones. **No more than 2 with "near me"** or the content sounds spammy. Use the main searches from step 1. You can type custom ones.
+3. **Important cities:** storefront business = just its own city. Service-area business = the 3 closest towns it wants, never more than 5. Paige adds these after the keywords in everything it writes, so fewer is better.
+4. **Audit area** (the map grid Paige tracks): in a city, about 6.5 x 6.5 miles; very dense city smaller; rural with little competition 9.75–26. Drag the red pin to center it on where they really work. Write the size in the client file. (One-offs: Paige's scan is a nice extra, but the before/after we report comes from Local Falcon.)
+5. **Profile optimizations.** Paige shows a new description, services, service descriptions, attributes, social links, flagged bad reviews and replies to unanswered reviews. **Approve sends it straight to Google**, so first copy or screenshot every suggestion into Claude. Claude returns keep / edit / remove. Then:
+   - Description: edit if needed, approve.
+   - Services and service descriptions: remove anything they don't offer, then approve.
+   - Attributes: turn on every one that's **true** for the business.
+   - Social links: Facebook, Instagram, LinkedIn, YouTube, booking/scheduling link, texting link. As complete as possible.
+   - Unanswered reviews (last 6 months): check the drafts, approve one by one or all. Paige then replies 5 a day to older ones. On one-offs, only if the client said yes in step 3.
+
+**4c. Automations (monthly clients; on one-offs set them up the same way, they just stop after 3 days)**
+- **Images:** upload the client's photos (drag and drop, or send the client the image upload link). Paige renames them with keywords, geotags them inside the audit area, writes a description and drips them onto the profile. Frequency: **Trust Paige**.
+- **Posts:** frequency **Trust Paige**. Images: real photos first, AI only when out (or never). Brand "some" of them with a few short text overlays. **Approvals: on, notifications to our team email (our setting, to confirm which address).** Connect Facebook / Instagram / LinkedIn (use the invite link if the client has to grant access). Review-to-post: on.
+- **Train Paige:** check what it learned from their website; add anything missing (services, towns, tone). Regenerate posts if you changed a lot.
+- **Review replies:** 1–3 stars = Paige drafts, **we approve**; 4–5 stars = automatic **(our setting, to confirm)**. Approver = our team email.
+- **Review requests:** we use our own review system for monthly clients (`reviews.md`) **(to confirm whether we also use Paige's link)**. If Paige's link is used: every rating must still be able to reach Google (we don't filter reviews), and **don't use the "Paige writes the review for the customer" text** without Jordan's OK. Google and the FTC treat reviews the customer didn't write themselves as a risk.
+- **Videos:** Google Business Profile on. YouTube if the client has a channel. Approvals to our team.
+- **Website & AI SEO:** Paige makes FAQs and schema code for the website. If we host their site, send both to the web team to add. Otherwise skip or send to the client's web person.
+- **Account manager alerts:** turn all on. Paige's "anything new in your business?" question can go to the client; **everything else to our team (our setting, to confirm)**.
+- **Reports:** every 30 days, start date = today, sent to our team (we send our own report to the client).
+- **Citations:** **(to confirm: do we turn these on, and is there an extra cost?)**
+
+**4d. Later (monthly):** each month check **Businesses > View details > Optimizations**. It lists what top profiles do that this one doesn't (review pace, posting, photos running out, missing offer). Approve-all for new services is there too.
 
 ## 5. Changes made by hand in Google
 Do these in the Google profile editor (search the business name on Google while logged in as Manager, then **Edit profile**):
