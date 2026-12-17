@@ -31,7 +31,7 @@ Required before any texts go out, including review requests by text. See `playbo
 
 ## 4. Google Business Profile
 - Accept the Manager invite. Connect the profile in GHL: **Settings > Integrations > Google** (also used for reviews).
-- Set up Paige (Merchynt) for the client **(to confirm steps)**.
+- Do the up-front optimization: follow `gbp-optimization.md` (monthly column).
 - Note the profile's current state in the client file (rating, number of reviews, categories) so we can show progress later.
 
 ## 5. Review requests

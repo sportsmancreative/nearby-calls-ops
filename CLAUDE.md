@@ -21,9 +21,12 @@ This repo is the shared memory for **Nearby Calls client onboarding and fulfillm
 | How onboarding works, step by step | `playbook/onboarding.md` |
 | Texting registration (A2P 10DLC) | `playbook/a2p-10dlc.md` |
 | Review requests | `playbook/reviews.md` |
+| Google profile optimization (monthly + one-off) | `playbook/gbp-optimization.md` |
 | One file per client | `clients/<client-slug>.md` (copy `clients/_template.md`) |
 | Guide for the team | `guides/start-an-onboarding.md` |
 | The onboarding skill | `.claude/skills/nc-onboarding/SKILL.md` |
+| The optimization skill (report, photo and post tools) | `.claude/skills/nc-gbp-optimization/` |
+| Guide for the team: optimizing a profile | `guides/optimize-a-google-profile.md` |
 
 ## Saving work (do this every session)
 1. Update the client's file in `clients/`: tick finished steps, add a dated line to the **Log**, and update **Waiting on**.

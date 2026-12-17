@@ -31,6 +31,30 @@
 - [ ] Client told what's live
 - [ ] Starting snapshot recorded (rating, review count)
 
+## GBP optimization
+Type: Monthly / One-off   ·   Main searches: 1) 2) 3)
+Scan settings (keep the same every time): tool, search, grid size, radius
+
+- [ ] Manager access on Google profile
+- [ ] Starting snapshot recorded (below)
+- [ ] Starting map scan (Paige baseline / Local Falcon) saved
+- [ ] Research done (categories, areas, description, services)
+- [ ] Client approved categories / areas / offer / old-review replies
+- [ ] Paige set up (monthly or 3-Day Optimization)
+- [ ] Paige suggestions checked by Claude, then saved
+- [ ] Hand edits done in Google (categories, areas, hours, links, socials, offer)
+- [ ] Photos prepared and uploaded (one-off)
+- [ ] Posts written, approved, scheduled (one-off)
+- [ ] Review link + QR sent
+- [ ] Report built, checked, approved by Jordan, sent
+- [ ] Day-30 scan and follow-up (one-off)
+
+### Starting snapshot
+(categories, description, services count, areas, hours, photos, last post, rating/review count, problems)
+
+### Changes made (before → after)
+- 
+
 ## Notes
 (Anything special about this client.)
 

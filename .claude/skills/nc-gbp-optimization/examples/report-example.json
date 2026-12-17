@@ -1,0 +1,88 @@
+{
+  "_note": "Example built from the real Waterman Truck Repair report (Sept 2026, monthly client). Copy this file into the client's folder, replace every value, and delete sections you don't need. type is 'monthly' or 'one-off'.",
+  "type": "monthly",
+  "client": "Waterman Truck Repair LLC",
+  "date": "September 25, 2026",
+  "intro": "This first report covers the groundwork on your Google Business Profile, the listing people see when they search for a mobile truck mechanic near them. Below is exactly what we changed, what is still in motion, and what we need from you.",
+  "summary_title": "The first month at a glance",
+  "summary": "Your profile started out nearly empty: no description, a short list of services with no detail under them, and no posts. It is now a fully built listing aimed squarely at mobile and roadside diesel work.",
+  "stats": [
+    {"num": "42", "label": "Services on the profile, each with its own description"},
+    {"num": "30", "label": "Of those services newly added"},
+    {"num": "4", "label": "Service areas set along your main highway routes"},
+    {"num": "2", "label": "Posts published: one written, one video"}
+  ],
+  "highlight": {"num": "0", "label": "Reviews on the profile. This is the top priority."},
+  "changes": [
+    {"item": "Business description", "what": "Written and published around the terms drivers search: mobile truck repair, roadside truck repair, mobile diesel mechanic.", "status": "Complete"},
+    {"item": "Services", "what": "30 new services added; descriptions written for the 12 already there.", "status": "Complete"},
+    {"item": "Service areas", "what": "Springfield, Joplin, Lebanon and Kansas City.", "status": "Complete"},
+    {"item": "Hours", "what": "Confirmed 24 hours, 7 days.", "status": "Complete"},
+    {"item": "Google posts", "what": "First post and first video published.", "status": "Active & Ongoing"},
+    {"item": "Review link", "what": "Being built now.", "status": "In progress"},
+    {"item": "Social profiles", "what": "None linked yet.", "status": "Your input needed"}
+  ],
+  "description": {
+    "before": "",
+    "after": "Waterman Truck Repair LLC provides fast, reliable mobile truck repair and roadside truck repair in Springfield and Joplin, MO. Our mobile diesel mechanic comes to you for on-site diagnostics and repairs..."
+  },
+  "categories": {
+    "primary": "Mechanic",
+    "secondary": [],
+    "intro": "We are checking whether a truck-specific primary category gives you a better shot at the searches you want.",
+    "note": "Category changes can make Google re-verify a profile, so we only change them after you approve."
+  },
+  "services": {
+    "title": "All 42 services now carry descriptions",
+    "intro": "Grouped by the kind of call they cover. If anything here is work you'd rather not take, tell us and we'll pull it.",
+    "groups": [
+      {"name": "Mobile & Roadside", "badge": "8 NEW", "items": ["Mobile Truck Repair", "Roadside Truck Repair", "24 Hour Mobile Truck Repair"]},
+      {"name": "Kept & rewritten", "badge": "12", "items": ["Brakes", "Electrical", "Oil Change"]}
+    ]
+  },
+  "service_areas": {
+    "now": [
+      {"name": "Springfield", "note": "Home base"},
+      {"name": "Joplin", "note": "I-44 West"},
+      {"name": "Lebanon", "note": "I-44 East"},
+      {"name": "Kansas City", "note": "US-65 / I-49 North"}
+    ],
+    "removed": []
+  },
+  "other_items": [
+    {"title": "Hours", "status": "Complete", "text": "Confirmed at 24 hours, 7 days. One of your real advantages over a shop."},
+    {"title": "Photos", "status": "Complete", "text": "12 job photos renamed, sized and added to the profile."}
+  ],
+  "map_scan": {
+    "title": "Your starting point on the map",
+    "intro": "A grid scan shows where you show up in the map results for one search, from points all around your area.",
+    "metrics": [{"num": "14.2", "label": "Average map position for \"mobile truck repair\""}],
+    "before_image": "",
+    "after_image": ""
+  },
+  "posts": {
+    "sample_label": "First published post",
+    "sample": "A well-kept rig like this doesn't happen by accident...",
+    "schedule": [
+      {"date": "Oct 2", "topic": "Fall hauling season check-up"},
+      {"date": "Oct 9", "topic": "What to do when your truck won't start"}
+    ]
+  },
+  "reviews": {
+    "intro": "Reviews are one of the strongest factors in whether Google shows you in the map results.",
+    "text": "The profile currently has zero reviews. It's the one piece we can't do for you: the reviews have to come from your actual customers.",
+    "link": "https://g.page/r/XXXX/review"
+  },
+  "next_steps": [
+    {"title": "Finish and send the review request link", "status": "In progress", "text": "This is the first thing you'll hear from us about."},
+    {"title": "Keep the posting schedule running", "status": "Active", "text": "New written and video posts going out on an ongoing basis."}
+  ],
+  "client_todos": [
+    {"title": "Start asking for reviews", "text": "As soon as we send the link."},
+    {"title": "Send photos of actual work", "text": "Phone photos are fine. Real job photos beat posed shots."},
+    {"title": "Tell us if you want to run an offer", "text": "Entirely optional."}
+  ],
+  "appendix_services": [
+    {"name": "Mobile Truck Repair", "description": "On-site truck repair in Springfield and Joplin..."}
+  ]
+}
