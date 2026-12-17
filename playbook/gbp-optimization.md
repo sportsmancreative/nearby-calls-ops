@@ -60,13 +60,13 @@ Based on Paige's own onboarding video (Dec 2025 version, youtu.be/IZTtOaif110). 
    - Services and service descriptions: remove anything they don't offer, then approve.
    - Attributes: turn on every one that's **true** for the business.
    - Social links: Facebook, Instagram, LinkedIn, YouTube, booking/scheduling link, texting link. As complete as possible.
-   - Unanswered reviews (last 6 months): check the drafts, approve one by one or all. Paige then replies 5 a day to older ones. On one-offs, only if the client said yes in step 3.
+   - Unanswered reviews (last 6 months): a person reads every draft (edit if needed), then approves. Paige then replies 5 a day to older ones. On one-offs, only if the client said yes in step 3.
 
 **4c. Automations (monthly clients; on one-offs set them up the same way, they just stop after 3 days)**
 - **Images:** upload the client's photos (drag and drop, or send the client the image upload link). Paige renames them with keywords, geotags them inside the audit area, writes a description and drips them onto the profile. Frequency: **Trust Paige**.
 - **Posts:** frequency **Trust Paige**. Images: real photos first, AI only when out (or never). Brand "some" of them with a few short text overlays. **Approvals: on, notifications to our team email (our setting, to confirm which address).** Connect Facebook / Instagram / LinkedIn (use the invite link if the client has to grant access). Review-to-post: on.
 - **Train Paige:** check what it learned from their website; add anything missing (services, towns, tone). Regenerate posts if you changed a lot.
-- **Review replies:** 1–3 stars = Paige drafts, **we approve**; 4–5 stars = automatic **(our setting, to confirm)**. Approver = our team email.
+- **Review replies:** **approval required for every star rating.** We never post an AI reply without a person reading it first (Jordan's rule). Approvers: sarah@sportsmancreative.com and team@nearbycalls.com.
 - **Review requests:** we use our own review system for monthly clients (`reviews.md`) **(to confirm whether we also use Paige's link)**. If Paige's link is used: every rating must still be able to reach Google (we don't filter reviews), and **don't use the "Paige writes the review for the customer" text** without Jordan's OK. Google and the FTC treat reviews the customer didn't write themselves as a risk.
 - **Videos:** Google Business Profile on. YouTube if the client has a channel. Approvals to our team.
 - **Website & AI SEO:** Paige makes FAQs and schema code for the website. If we host their site, send both to the web team to add. Otherwise skip or send to the client's web person.
