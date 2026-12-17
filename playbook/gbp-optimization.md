@@ -18,7 +18,8 @@ Who does what: a person (Sarah or Lisa) does every click in Google, Paige, Local
 ---
 
 ## 1. Get access and a starting snapshot (day 1)
-1. Client adds us as a **Manager** on their Google Business Profile. Claude writes the ask, ready to paste. **(to confirm: which Google account we use)**
+1. Client gives us **Manager** access to their Google Business Profile. Send them our access link (Claude writes the message): https://portal.nearbycalls.com/external-gbp-invitation/495344d6-4e02-47d2-a1b7-12b1efd2f176
+   They click it, sign in to the Google account that owns their profile, and Manager access is shared with **team@nearbycalls.com** automatically. That's the account we use for new clients. (Some older clients shared access with info@sportsmancreative.com instead; check the client file.) Write which account has access in the client file.
 2. Fill the **Starting snapshot** in the client file. Take screenshots of the profile (desktop) and paste them to Claude, or paste the profile link. Record:
    - Name, primary + secondary categories, description (copy the exact text), services (count, and whether they have descriptions), service areas, hours, website link, appointment link, attributes, social links
    - Photos (rough count, any real job photos?), last post date, rating and review count, unanswered reviews

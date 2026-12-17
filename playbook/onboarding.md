@@ -9,7 +9,7 @@ This is the order we onboard a new Nearby Calls client. It's a first draft built
 ## 1. Welcome and intake
 - Send the welcome message (Claude drafts it, a person approves and sends).
 - Collect the intake info in **Intake checklist** below. Ask for everything in one message so the client isn't chased five times.
-- Ask the client to add us as a **Manager** on their Google Business Profile **(to confirm: which Google account we use)**.
+- Send the client our Google access link so they share **Manager** access with team@nearbycalls.com: https://portal.nearbycalls.com/external-gbp-invitation/495344d6-4e02-47d2-a1b7-12b1efd2f176 (older clients may use info@sportsmancreative.com). Note which account in the client file.
 
 ### Intake checklist (ask the client)
 - Business legal name (exactly as on IRS paperwork) and any "doing business as" name
