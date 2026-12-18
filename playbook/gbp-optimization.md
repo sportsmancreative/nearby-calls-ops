@@ -24,6 +24,7 @@ Who does what: a person (Sarah or Lisa) does every click in Google, Paige, Local
    - Name, primary + secondary categories, description (copy the exact text), services (count, and whether they have descriptions), service areas, hours, website link, appointment link, attributes, social links
    - Photos (rough count, any real job photos?), last post date, rating and review count, unanswered reviews
    - Anything wrong (wrong hours, typos, dead website link, old address)
+   - **When the profile was created or last verified** (ask the client if you can't tell). Google says new or newly verified profiles can take **up to 30 days** to show consistently in search (guidance updated Dec 2026).
 3. Pick **1–3 main searches** with the client in mind, e.g. "mobile truck repair", "Medicare insurance agent". These drive the scan, the description, services and post topics.
 4. **Starting map scan**
    - Monthly: run Paige's baseline report.
@@ -81,6 +82,7 @@ Do these in the Google profile editor (search the business name on Google while 
 - Categories (approved ones), service areas (approved), hours fixes, appointment/booking link, website link, social profiles, offer (approved)
 - **Photos** (one-offs): run Claude's photo tool on the client's real photos (see SKILL), then upload the prepared photos under **Photos > Add photos**. Aim for 10–20, real work over stock. Logo and cover photo too if missing.
 - Write each change into the client file as you go (before → after). That's what the report is built from.
+- **If Google asks to re-verify** after a change: walk the client through it, write the new verification date in the client file, and tell them it can take up to 30 days for the profile to show consistently again. Don't assume a suspension or a rejected verification is just this delay; check the profile status.
 
 ## 6. Posts
 - **Monthly:** Paige runs the posting. Nothing else to do.
@@ -93,7 +95,7 @@ Do these in the Google profile editor (search the business name on Google while 
 ## 8. Report
 1. Claude fills in the report from the client file and the before/after notes, using the skill's report tool. Same style as past reports: at a glance numbers, change table, description before/after, categories, services by group, service areas, posts, reviews, what's next, what we need from them, what to expect.
 2. **A person reads the whole PDF.** Check every number matches the profile. Until Jordan says otherwise, **Jordan approves each report before it goes out.**
-3. Send it with a short note (Claude drafts). Never promise rankings, calls or review counts.
+3. Send it with a short note (Claude drafts). Never promise rankings, calls or review counts. If the profile was created or verified in the last 30 days, say that Google can take up to 30 days to show it consistently.
 
 ## 9. After
 - **Monthly:** client moves to normal ongoing work (`onboarding.md` step 7).

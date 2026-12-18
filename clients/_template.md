@@ -7,7 +7,7 @@
 | Started | YYYY-MM-DD |
 | Main contact | Name, title (email and phone live in GHL) |
 | GHL sub-account | name (location ID once known) |
-| Google Business Profile | link · Manager access: team@nearbycalls.com / info@sportsmancreative.com |
+| Google Business Profile | link · verified/created: YYYY-MM-DD · Manager access: team@nearbycalls.com / info@sportsmancreative.com |
 | Website | |
 | Owner on our side | Sarah / Lisa |
 
