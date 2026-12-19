@@ -38,13 +38,13 @@ Give Claude the website link and the top 3 businesses in the map results for the
 - **Service list:** what's missing, grouped by type, only things the client actually offers (check the website).
 - **Gaps:** hours, appointment link, social links, attributes, offers, photos.
 
-## 3. Client approvals (before touching those items)
-Send ONE message asking the client to approve:
-- **Category changes.** Changing categories can make Google re-verify the profile. If the client is about to move or re-verify anyway, hold the change until then and say so in the report (AccuraTax example).
-- **Service area changes.**
-- **An offer** (e.g. "Free consultation", first-time discount), if they want one.
-- **Replying to old reviews** left before they owned the business, if any.
-- Anything Claude flagged that it isn't sure they offer.
+## 3. Heads-up and go-ahead (once, up front)
+We don't ask the client to approve each change. Before we start, send ONE message (Claude drafts) that:
+- **Warns about re-verification:** changes to a Google profile (especially categories) can make Google ask them to verify it again, usually by video. If that happens, we walk them through it. Ask them to reply to say we're good to go.
+- Asks only the questions we can't answer ourselves: anything Claude isn't sure they offer, whether they want an offer on the profile (e.g. free consultation, first-time discount), and whether to reply to old reviews left before they owned the business (if any).
+
+Once they say go, we make the changes (categories, services, service areas, description and so on) without asking again. They see everything in the report afterward. Don't offer in client messages or the report to undo changes; if a client asks, we can.
+- If the client is about to move or re-verify anyway, it can make sense to hold category changes until then (AccuraTax example). Note that in the report.
 
 ## 4. Paige (setup and recommendations)
 Based on Paige's own onboarding video (Dec 2025 version, youtu.be/IZTtOaif110). Settings marked **(our setting, to confirm)** are where Nearby Calls does it differently from Paige's defaults: our team uploads and approves things, not the client. Fix them in this file after Jordan's first real run.
@@ -61,7 +61,7 @@ Based on Paige's own onboarding video (Dec 2025 version, youtu.be/IZTtOaif110). 
    - Services and service descriptions: remove anything they don't offer, then approve.
    - Attributes: turn on every one that's **true** for the business.
    - Social links: Facebook, Instagram, LinkedIn, YouTube, booking/scheduling link, texting link. As complete as possible.
-   - Unanswered reviews (last 6 months): a person reads every draft (edit if needed), then approves. Paige then replies 5 a day to older ones. On one-offs, only if the client said yes in step 3.
+   - Unanswered reviews (last 6 months): a person reads every draft (edit if needed), then approves. Paige then replies 5 a day to older ones. Older reviews from a previous owner: only if the client said yes in step 3.
 
 **4c. Automations (monthly clients; on one-offs set them up the same way, they just stop after 3 days)**
 - **Images:** upload the client's photos (drag and drop, or send the client the image upload link). Paige renames them with keywords, geotags them inside the audit area, writes a description and drips them onto the profile. Frequency: **Trust Paige**.
@@ -79,7 +79,7 @@ Based on Paige's own onboarding video (Dec 2025 version, youtu.be/IZTtOaif110). 
 
 ## 5. Changes made by hand in Google
 Do these in the Google profile editor (search the business name on Google while logged in as Manager, then **Edit profile**):
-- Categories (approved ones), service areas (approved), hours fixes, appointment/booking link, website link, social profiles, offer (approved)
+- Categories, service areas, hours fixes, appointment/booking link, website link, social profiles, offer (if the client wants one)
 - **Photos** (one-offs): run Claude's photo tool on the client's real photos (see SKILL), then upload the prepared photos under **Photos > Add photos**. Aim for 10–20, real work over stock. Logo and cover photo too if missing.
 - Write each change into the client file as you go (before → after). That's what the report is built from.
 - **If Google asks to re-verify** after a change: walk the client through it, write the new verification date in the client file, and tell them it can take up to 30 days for the profile to show consistently again. Don't assume a suspension or a rejected verification is just this delay; check the profile status.

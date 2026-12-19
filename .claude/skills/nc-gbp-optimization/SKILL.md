@@ -16,7 +16,7 @@ You're helping a non-technical teammate (Sarah or Lisa). Read `CLAUDE.md` for th
 - **Research** (playbook step 2): read the client's website (fetch it) and whatever they paste about competitors. Suggest categories, service areas, description and services. Explain each pick in one line.
 - **Description:** max 750 characters, natural wording, main searches once each, no phone/links/prices/caps.
 - **Check Paige's suggestions** (step 4): return a table: suggestion, keep / edit / remove, reason, and the edited text when it's "edit". Be strict about services the client doesn't offer and claims you can't back up from their site.
-- **Client messages:** access request, approvals (one message), report email, day-30 note. Ready to paste. A person sends them.
+- **Client messages:** access request, the one up-front heads-up (re-verification warning + only the questions we can't answer ourselves; never ask them to approve each change, and never offer to undo changes), report email, follow-up note. Ready to paste. A person sends them.
 - **Photos** (one-offs, step 5): ask them to upload the client's photos (JPG/PNG; ask for JPG if they're HEIC). Look up real coordinates for the business address and 1–3 service-area towns. Then run:
   ```
   python3 .claude/skills/nc-gbp-optimization/scripts/geotag_photos.py --in <photos> --out <out> \

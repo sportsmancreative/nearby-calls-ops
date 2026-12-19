@@ -14,7 +14,7 @@ For Sarah and Lisa. This is the same job for every new Nearby Calls client and f
 2. **Starting snapshot.** Screenshot the client's Google profile and paste it in. Claude writes down where it started.
 3. **Starting map scan.** Monthly: run Paige's baseline report. One-off: run a Local Falcon scan. Give Claude the result.
 4. **Research.** Claude suggests categories, towns, a new description and missing services.
-5. **Client approvals.** Claude writes one message asking the client to OK category and town changes (and an offer, if any). You send it and tell Claude the answer.
+5. **Heads-up to the client.** Claude writes one message warning that changes can make Google ask them to re-verify, plus any quick questions (an offer, services we're unsure about). Once they say go, we make the changes. No need to ask them about each one.
 6. **Paige.** Add the business in Paige. Monthly: normal plan. One-off: the **3-Day Optimization**. When Paige shows its suggestions, **copy them into Claude before you click Save.** Claude tells you what to keep, change or remove. Then save.
 7. **Hand edits in Google.** Claude gives you the list (categories, towns, hours, links, offer). You make them in the Google profile editor.
 8. **Photos (one-off).** Upload the client's photos to Claude. Claude renames, resizes and tags them and gives you a zip. Upload those to the Google profile.
