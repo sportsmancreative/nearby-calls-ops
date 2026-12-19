@@ -30,7 +30,7 @@
     "primary": "Mechanic",
     "secondary": [],
     "intro": "We are checking whether a truck-specific primary category gives you a better shot at the searches you want.",
-    "note": "Category changes can make Google re-verify a profile, so we only change them after you approve."
+    "note": "Category changes can occasionally make Google re-verify a profile. If that happens, we will walk you through it."
   },
   "services": {
     "title": "All 42 services now carry descriptions",
