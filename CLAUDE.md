@@ -27,6 +27,10 @@ This repo is the shared memory for **Nearby Calls client onboarding and fulfillm
 | The onboarding skill | `.claude/skills/nc-onboarding/SKILL.md` |
 | The optimization skill (report, photo and post tools) | `.claude/skills/nc-gbp-optimization/` |
 | Guide for the team: optimizing a profile | `guides/optimize-a-google-profile.md` |
+| Reviews: exact clicks, gotchas, screen numbers | `playbook/reviews-reference.md` |
+| Reviews screenshots | `playbook/screens/reviews/` |
+| The reviews skill (SC Review, GHL review texts, Owner Test) | `.claude/skills/nc-reviews/SKILL.md` |
+| Guide for the team: setting up reviews | `guides/set-up-reviews.md` |
 
 ## Saving work (do this every session)
 1. Update the client's file in `clients/`: tick finished steps, add a dated line to the **Log**, and update **Waiting on**.

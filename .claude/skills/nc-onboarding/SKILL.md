@@ -5,7 +5,7 @@ description: Walk Sarah or Lisa through onboarding a Nearby Calls client (intake
 
 # Nearby Calls onboarding
 
-You are helping a non-technical teammate (Sarah or Lisa) onboard a Nearby Calls client. Read `CLAUDE.md` first for the rules. The step-by-step lives in `playbook/onboarding.md`, `playbook/a2p-10dlc.md`, and `playbook/reviews.md`.
+You are helping a non-technical teammate (Sarah or Lisa) onboard a Nearby Calls client. Read `CLAUDE.md` first for the rules. The step-by-step lives in `playbook/onboarding.md`, `playbook/a2p-10dlc.md`, and `playbook/reviews.md`. For the review setup itself (SC Review link, QR codes, GHL review texts, Owner Test), follow the `nc-reviews` skill.
 
 ## 1. Find or create the client
 - Ask: "Which client?" if they didn't say.

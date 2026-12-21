@@ -1,38 +1,170 @@
-# Review requests
+# Reviews
 
-Goal: after every job, the client's customer gets a friendly text or email with a link to leave a Google review. Never promise a client a number of reviews or a rating.
+Built from Cody Irwin's setup (Irwin Benefit Consulting, live Dec 21, 2026) with Jordan.
+- **Exact clicks, gotchas, screenshot numbers:** `playbook/reviews-reference.md`
+- **Screenshots:** `playbook/screens/reviews/` (Nifty ones in `nifty/`)
 
-Source: HighLevel help center (checked Nov 24, 2026).
+Never promise a client a number of reviews or a rating.
 
-## 1. Connect Google
-- In the client's sub-account: **Settings > Integrations > Google**, sign in with the Google account that manages their Business Profile, and pick the right location.
-- New sub-accounts may show a **guided review setup** on the Reputation page. Use it if it's there; it walks through the same steps below and disappears once done.
+## Two levels
+1. **SOP 1: SC Review setup.** Every Nearby Calls client gets this. A review link and QR codes. No texting registration needed.
+2. **SOP 2: Full review system.** Automated review texts and emails, plus an optional "reactivation" blast to past customers. It's included in every NC package. It needs a GHL sub-account with A2P approved (`playbook/a2p-10dlc.md`), SOP 1, a NiftyImages personalized image, and a branded review domain.
 
-## 2. Review link
-- **Reputation > Settings > Review Link**. Choose Google (or paste the client's Google review link as a **Custom Link**).
-- Test: open the link in a private browser window. It should open the "write a review" box for the right business.
+## STOP rules (Claude and the operator)
+**STOP: human** means Claude stops and asks before going further. A person has to do the step or say yes to it.
+- Any **Save / Create / Submit / Publish / Authorize / Connect** button on any screen. Claude asks first, every time (Jordan's rule).
+- **Sign-ins and passwords.** This covers Google, Cloudflare, NiftyImages, GHL, SC Review and Canva. The person signs in using the shared Apple Passwords. Claude never types a password.
+- **File uploads** (logos, images). The file picker needs a person.
+- **Anything that reaches the client or their customers.** That means emails, the Owner Test tag, workflows going live and GBP posts.
+- **Deleting anything** (test contacts, DNS records).
 
-## 3. Email requests (can start right away)
-- **Reputation > Settings > Email Requests**. Turn on **Enable Email Review Requests**.
-- When to send: 1 hour after the request is triggered is a good start. Repeat every 2 days, maximum 2 retries; it stops once they click.
-- Pick the sender email. Create a template (or import one), drag in the **Review Link** element, then **Set Email Templates** for Live and Retry, and **Save**.
+## Prerequisite
+We need **manager access to the client's Google Business Profile** before starting. See `playbook/gbp-optimization.md` (Paige invite link, team@nearbycalls.com).
 
-## 4. Text requests (only after A2P is approved)
-- **Reputation > Settings > SMS Requests**. Turn on **Enable SMS Review Requests**.
-- Same timing settings. Pick the client's A2P Verified number as sender.
-- Template must include `{{reputation.review_link}}` and opt-out wording. Assign Live and Retry templates and **Save**.
+## Ask the client up front (intake)
+- **Review filter.** Should low ratings (1-3 stars) see a private feedback form first? We recommend **OFF**. If it never came up, leave it OFF. Cody: ON (he was pitched with it).
+- For SOP 2: **reactivation** to past customers, or only new customers going forward?
+- A photo of the owner or a company vehicle for the review image. Don't wait on it: we build one from their logo and site.
+- Facebook/Instagram for 5-star review posts? This is asked after go-live, in the hand-off email.
 
-Default text (edit for the client):
-> Hi {{contact.first_name}}, thanks for choosing {Business}! If you have a minute, a quick Google review helps us a lot: {{reputation.review_link}} Reply STOP to opt out.
+---
 
-## 5. How requests get sent
-Pick one with the client and write it in their file:
-- **By hand**: Reputation > Requests > send to one person or a list. Good to start.
-- **From a contact**: open the contact, click **Send Review Request**.
-- **Automatic**: a Workflow with the **Send Review Request** action, triggered by a tag (for example `job complete`), a pipeline stage, or an app integration. **(to confirm: does our snapshot already have this workflow?)**
+## SOP 1: SC Review setup (every client)
+SC Review = app.screview.com (white-label). Reference: "SOP 1" through "QR codes".
 
-## 6. Test before go-live
-Send a request to a team member's email and phone. Check the link, the wording, and the business name. Then tell the client it's live.
+1. **Add the customer:** Customers > Manage Customers > Add customer.
+   - Use the client's name, email and business name. The business name must be unique; we use "Name 2" if it's taken.
+   - Upload the **dark-text logo** now.
+   - Plan: always **FREE**. Leave "Email login credentials" **OFF**, along with the GBP/FB link options.
+   - **STOP: human** before Create Customer.
+2. **Switch view:** top-left toggle Agency > **Customer**, then pick the business. This switches the view for the whole login, so check nobody is working in another customer.
+3. **Connect Google:** Integrations & Sources > Google > Grant Access. **STOP: human** for the Google sign-in, using **team@nearbycalls.com** (older clients: info@sportsmancreative.com). Pick the "Nearby Calls Team" account, then tick ONLY this client's location (check the address). **STOP: human** before "Connect Location & Sync Reviews". Leave Publishing OFF, because Paige posts.
+4. **Mobile fix (every client):** add a custom "Google" source. The built-in one opens the iPhone Maps app with no review box.
+   - Get the GBP **Ask for reviews** link (g.page/r/.../review) from business.google.com, signed in as team@. Use the copy icon.
+   - Integrations > Custom Sources > Add custom source:
+     - Name **Google**
+     - Domain `https://www.google.com/` (with the trailing slash)
+     - Review URL = the g.page link
+     - Logo = `.claude/skills/nc-reviews/assets/google-g-logo-cropped.png`
+   - **STOP: human** for the upload and Create.
+   - Then Review Tools > Feedback Forms > Main > Edit > Setup > Review Sites: tick **Google** (custom), untick **Google Places**. It should show "1 active". **STOP** before Save.
+5. **Feedback form settings:**
+   - **Stop Negative Feedback:** per the client's answer. Default OFF.
+   - If ON, low ratings go to the client's GHL "Internal Feedback Form" (SOP 2, step 6). Set it under Content & Flow > Private Feedback > More Options: turn "Show Custom Form" OFF, then paste the **branded** GHL form URL into **Redirect URL**.
+   - Feedback Recipients stays empty.
+   - Under Appearance, set the button colors to the brand color.
+   - **STOP** before Save.
+6. **Test the review link** (Setup > Form URL, e.g. app.screview.com/review/<slug>):
+   - Desktop: click 5 stars. A Google review box should open, ready to type.
+   - **STOP: human:** do the same on a phone.
+   - Never post a test review.
+7. **Auto Respond rule:**
+   - Name "Sportsman Creative Responding". All stars, all sources.
+   - AI reply with the "Local Service Business" prompt.
+   - **Require approval ON**, with approval email **team@nearbycalls.com**.
+   - We never auto-post an AI reply. **STOP** before Save. Don't click "Old Reviews".
+8. **QR codes:**
+   - Review Tools > QR Codes > Create. Name it "Main" and keep the defaults. **STOP** before Save.
+   - Download the PNG versions: Standard, With Google Logo, Modern, Minimal.
+   - Save them to Google Drive > Customers > <client> > "Review Request QR Codes".
+9. **Hand-off email (SOP 1-only clients):** the review link plus the 4 QR PNGs (all go to the same place; they're just different designs). **STOP: human** sends it.
 
-## Lessons learned
-(Add a dated line each time we learn something.)
+---
+
+## SOP 2: Full review system (GHL)
+Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account (made from the NC reviews snapshot). Reference: "FIRST THING", "Branded Domain", "Custom Values", "Owner Test".
+
+1. **Reviews AI = OFF, FIRST, before any contacts:** Reputation > Settings > Reviews AI > **Off**. It applies at once. GHL never replies to reviews; SC Review does, with approval.
+2. **Branded Domain (required):**
+   - Settings > Business Profile > Branded Domain, using `<business>.reviewourco.com`. Jordan prefers the business name, e.g. irwinbenefits; initials are OK, e.g. Cody = ibc. This is different from the client's screview.com subdomain.
+   - Add Domain > Continue. GHL detects Cloudflare.
+   - **STOP: human:** Authorize domain. Sign in to Cloudflare with Google (info@sportsmancreative.com) if asked. On the "Authorize DNS records from LeadConnector" page, check the single CNAME, then click Authorize.
+   - Wait ~30s ("Authorizing...") until the field shows Modify and a trash icon.
+   - **KNOWN GLITCH:** retype **Business Phone with +1**, then click **Update Information AGAIN**. Then **reload** and confirm the domain is still there. If you skip this, the domain silently doesn't stick (it happened to Cody).
+   - **NEVER change the agency API domain.** A2P forms must stay on a Nearby Calls domain.
+   - Screens 85-93.
+3. **Review link:** Reputation > Settings > Review Link > Custom Link = the SC Review form link. **STOP** before Save.
+4. **Custom values** (Settings > Custom Values). Change **Value** only. Never touch Name, Folder or Key.
+   - 01 SC Review link
+   - 02 400x160 dark-text logo URL (a person uploads it to Media Storage)
+   - 03 Nifty URL (see step 5)
+   - 04 owner first name
+   - 05 business name
+   - 06 `reviewourco.com` (or the client's own domain)
+   - 07 `0`
+   - 08 `No`
+   - 09 blank
+   - 10-12 Nearby Calls / team@nearbycalls.com / app.nearbycalls.com
+   - **STOP** before each Update.
+5. **NiftyImages personalized image:**
+   - Claude builds the image unless the client sent one. 1000x1000: big logo, at most one short line, empty bottom band.
+   - In Nifty: upload it (**STOP: human**, file picker). Add a 75%-white rounded shape and a merge tag "name", with the text **"Hey, [name]!"** in bold charcoal at the largest size where long first names fit. Test Bartholomew and Christopher.
+   - Fallback = **"Hey, Friend!"**. The fallback replaces the whole line.
+   - Name it "<Business> - Review Request". **STOP** before Save.
+   - Copy only the URL (https:// through MERGE_TAG) and swap MERGE_TAG for `{{contact.first_name}}`. That goes in custom value 03.
+6. **Internal Feedback Form** (low ratings, from the snapshot):
+   - Sites > Forms > Internal Feedback Form.
+   - **Add the logo header** (the snapshot form has none, so customers see a bare form). Scroll the left panel to **Customized**, then drag **Html** to the very top of the form. If it lands mid-form, drag it up again. Click it, then **Edit HTML**, paste the header from the reference ("Private feedback form needs a logo header"), and swap in the client's logo URL (custom value 02) and business name. Click **Yes, Save** (this only stages it).
+   - Set the button to the brand color. **STOP** before the top **Save**. GHL then shows an "Alert! Third-party scripts" box: click **Proceed** (our header is only an image and text).
+   - Open the branded form link and check the logo shows.
+   - Its link = `https://<subdomain>.reviewourco.com/widget/form/<id>`, not link.nearbycalls.com. Put it in SC Review's Redirect URL (SOP 1, step 5).
+7. **Email sending domain:** Agency view > Settings > Email Services > Sub-account Settings > pencil > LeadConnector, domain **mail.reviewourco.com**. **STOP** before Save. Clients without their own domain send as "Review Us"; Jordan says that's fine.
+8. **Reputation > Settings > SMS Requests and Email Requests** (check every client):
+   - Send Immediately. Repeat every **3 Days**, max retries **2**. The snapshot ships with 1 day, so fix it. These auto-save.
+   - Nifty image on the **first text only**: Follow Ups #1-#3 have "Request with Image" OFF.
+   - Templates: keep each to 2 segments or fewer. Use straight apostrophes only. Never say "last message".
+   - The approved follow-up copy is in the reference.
+9. **Snapshot pieces to check** (until snapshot v2 ships them):
+   - Review Request Enrollment Form, with its On Submit message
+   - Logo header on the Internal Feedback Form (step 6)
+   - "Internal Form - Add Contact To Campaign" workflow
+   - "Chat widget inquiry" workflow
+   - Trigger link "Review Link (Owner Test)"
+   - "08. Owner Test" workflow
+   - Build steps for each are in the reference.
+10. **Review repurposing:**
+    - Marketing > Social Planner > connect the GBP. **STOP: human** for the Google sign-in; if Chrome loops, try Safari.
+    - Reputation > Settings > Integrations > Connect account (human).
+    - Planner > New Post > Post reviews:
+      - Google Business Profile, 5 stars, max 1 post, every week Mon 10:00 AM
+      - Brand gradient background with the logo in the bottom fifth
+      - **4 caption variations**: no claims, no regulated wording
+    - Zoom-screenshot the preview card for the hand-off email. **STOP** before Create post.
+11. **Go live:**
+    - Look over everything. **STOP: Jordan/operator OK**, then **Publish 01 Review Requests**.
+    - **NEVER publish 04** (it enrolls every new contact). It's only for integrations with no other trigger.
+12. **Operator test (your own info):**
+    - Submit the enrollment form with your own name, cell and email.
+    - In 01, skip the 2-hour wait: step badge > tick your contact > running-person icon > Move all (screens 80-83).
+    - Check:
+      - the text comes from the client's number, with the "Hey, <you>!" image
+      - the email "Question for <you>"
+      - the link starts with `https://<subdomain>.reviewourco.com`
+      - 5 stars forward to Google
+    - Also run the **Owner Test on yourself** (step 14).
+    - Replying to a review text fires workflow 02 (auto-reply: unmonitored line). That reply creates a contact tagged "replied".
+    - **Delete every test contact you created** (including that "replied" one): contact > trash icon > type DELETE > Delete contact. Reload the list to confirm.
+13. **Hand-off email to the client** (the operator sends it from their own email; **STOP: human**):
+    - The **branded** enrollment form link, `https://<subdomain>.reviewourco.com/widget/form/<id>`. Tell them to bookmark it.
+    - Their review link and QR codes.
+    - "You'll be getting a sample review request text and email **shortly**." Never give a time.
+    - The review-post example image, and a question about Facebook/Instagram.
+    - Template: `clients/irwin-benefits-consulting.md` (Hand-off email).
+14. **Owner Test (after the hand-off email is sent):**
+    - Add the client's own contact: Customers > Add Contact, with name, email and cell (it adds the +1). **STOP: check the spelling with the requester before Save.**
+    - Tags **+** > search "owner test" > click the chip (check mark) > **Apply**. Never create a new spelling of the tag. Screens 100-104.
+    - What happens next:
+      - The workflow waits **10 minutes** (safety wait), then sends the sample text (Nifty image and trigger link) and the sample email from "Review Us".
+      - 1 minute later, the NC explainer text: "Questions? Email us at team@nearbycalls.com or call/text us at 417-815-5774."
+      - Then it removes the tag. No follow-ups fire.
+    - **Tagged the wrong person?** You have 10 minutes. Remove them from "08. Owner Test" (from the workflow, or contact > Actions), then remove the tag.
+
+## Rules learned (dated)
+- 2026-12-17: Reviews AI OFF first. No review filter unless the client wants it. AI replies always need human approval. Custom "Google" source for every client.
+- 2026-12-21: 3 days, max 2 retries. Nifty image on the first text only. Opt someone out: Reputation > Requests > search > **Stop** (SMS/email).
+- 2026-12-21: Every sub-account gets a Branded Domain (watch for the phone glitch). Every link we give the client or their customers uses it. Put a 10-minute safety wait before actions in tag-triggered workflows. Timing in client emails stays generic.
+- 2026-12-21: The Internal Feedback Form needs a logo header like the enrollment form (Cody's was missing it).
+- 2026-12-21: Unsaved GHL workflow-builder work is lost if the tab navigates away. Save early. GHL lists can be stale, so reload, or use Search on the Workflows list.
+
+## Waiting on snapshot v2
+Once the new NC reviews snapshot is loaded, steps that are built by hand today become "check only". Update this file then.
