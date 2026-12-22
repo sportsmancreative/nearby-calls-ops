@@ -75,7 +75,7 @@ SC Review = app.screview.com (white-label). Reference: "SOP 1" through "QR codes
 ---
 
 ## SOP 2: Full review system (GHL)
-Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account (made from the NC reviews snapshot). Reference: "FIRST THING", "Branded Domain", "Custom Values", "Owner Test".
+Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account, made from the snapshot **"NC Review Snapshot v2"** (Agency > Account Snapshots). Older clients may be on the old snapshot. Reference: "FIRST THING", "Branded Domain", "Custom Values", "Owner Test".
 
 1. **Reviews AI = OFF, FIRST, before any contacts:** Reputation > Settings > Reviews AI > **Off**. It applies at once. GHL never replies to reviews; SC Review does, with approval.
 2. **Branded Domain (required):**
@@ -88,6 +88,7 @@ Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account (made fro
    - Screens 85-93.
 3. **Review link:** Reputation > Settings > Review Link > Custom Link = the SC Review form link. **STOP** before Save.
 4. **Custom values** (Settings > Custom Values). Change **Value** only. Never touch Name, Folder or Key.
+   - **The snapshot brings every value in BLANK** (names only, confirmed with snapshot v2). Fill in **all** of them, every client. The forms take their logo, business name and button color from these, so blanks show up as a missing logo and a gold button.
    - 01 SC Review link
    - 02 400x160 dark-text logo URL (a person uploads it to Media Storage)
    - 03 Nifty URL (see step 5)
@@ -98,6 +99,7 @@ Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account (made fro
    - 08 `No`
    - 09 blank
    - 10-12 Nearby Calls / team@nearbycalls.com / app.nearbycalls.com
+   - 13 Brand Button Color For Forms: the client's brand color as a hex code, e.g. `#997747`
    - **STOP** before each Update.
 5. **NiftyImages personalized image:**
    - Claude builds the image unless the client sent one. 1000x1000: big logo, at most one short line, empty bottom band.
@@ -105,26 +107,21 @@ Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account (made fro
    - Fallback = **"Hey, Friend!"**. The fallback replaces the whole line.
    - Name it "<Business> - Review Request". **STOP** before Save.
    - Copy only the URL (https:// through MERGE_TAG) and swap MERGE_TAG for `{{contact.first_name}}`. That goes in custom value 03.
-6. **Internal Feedback Form** (low ratings, from the snapshot):
-   - Sites > Forms > Internal Feedback Form.
-   - **Add the logo header** (the snapshot form has none, so customers see a bare form). Scroll the left panel to **Customized**, then drag **Html** to the very top of the form. If it lands mid-form, drag it up again. Click it, then **Edit HTML**, paste the header from the reference ("Private feedback form needs a logo header"), and swap in the client's logo URL (custom value 02) and business name. Click **Yes, Save** (this only stages it).
-   - Set the button to the brand color. **STOP** before the top **Save**. GHL then shows an "Alert! Third-party scripts" box: click **Proceed** (our header is only an image and text).
-   - Open the branded form link and check the logo shows.
-   - Its link = `https://<subdomain>.reviewourco.com/widget/form/<id>`, not link.nearbycalls.com. Put it in SC Review's Redirect URL (SOP 1, step 5).
+6. **Check both forms** (Sites > Forms; they come from the snapshot):
+   - **Internal Feedback Form** (low ratings) and **Review Request Enrollment Form**. Both have an HTML header that pulls the logo (02), business name (05) and button color (13) from custom values, so there's nothing to edit here.
+   - Open each form's **branded** link and check the client's logo, business name and button color show. If not, fix the custom value, not the form.
+   - Links = `https://<subdomain>.reviewourco.com/widget/form/<id>`, never link.nearbycalls.com. Put the feedback form's link in SC Review's Redirect URL (SOP 1, step 5).
 7. **Email sending domain:** Agency view > Settings > Email Services > Sub-account Settings > pencil > LeadConnector, domain **mail.reviewourco.com** for every new client, even ones with their own domain (Jordan, Dec 21). **STOP** before Save. Emails come from "Review Us"; Jordan says that's fine.
 8. **Reputation > Settings > SMS Requests and Email Requests** (check every client):
-   - Send Immediately. Repeat every **3 Days**, max retries **2**. The snapshot ships with 1 day, so fix it. These auto-save.
+   - **Set the default SMS sender number** to the client's texting number (the snapshot leaves it blank).
+   - Check: Send Immediately, repeat every **3 Days**, max retries **2** (snapshot v2 brings these in). These auto-save.
    - Nifty image on the **first text only**: Follow Ups #1-#3 have "Request with Image" OFF.
    - Templates: keep each to 2 segments or fewer. Use straight apostrophes only. Never say "last message".
    - The approved follow-up copy is in the reference.
-9. **Snapshot pieces to check** (until snapshot v2 ships them):
-   - Review Request Enrollment Form, with its On Submit message
-   - Logo header on the Internal Feedback Form (step 6)
-   - "Internal Form - Add Contact To Campaign" workflow
-   - "Chat widget inquiry" workflow
-   - Trigger link "Review Link (Owner Test)"
-   - "08. Owner Test" workflow
-   - Build steps for each are in the reference.
+9. **Check the snapshot pieces** (snapshot v2 brings them in; just look):
+   - Automation > Workflows > folder **"1. Review Workflows"**: 10 workflows. **01 and 04 Draft**, the rest Published, including "Internal Form - Add Contact To Campaign", "Chat widget inquiry" and "08. Owner Test (Send Client A Sample Review Request)".
+   - Trigger link "Review Link (Owner Test)".
+   - Sites > Chat Widget: the texting registration makes its own. The snapshot adds none.
 10. **Review repurposing:**
     - Marketing > Social Planner > connect the GBP. **STOP: human** for the Google sign-in; if Chrome loops, try Safari.
     - Reputation > Settings > Integrations > Connect account (human).
@@ -170,5 +167,6 @@ Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account (made fro
 - 2026-12-21: The Internal Feedback Form needs a logo header like the enrollment form (Cody's was missing it).
 - 2026-12-21: Unsaved GHL workflow-builder work is lost if the tab navigates away. Save early. GHL lists can be stale, so reload, or use Search on the Workflows list.
 
-## Waiting on snapshot v2
-Once the new NC reviews snapshot is loaded, steps that are built by hand today become "check only". Update this file then.
+## Snapshot
+- Current: **NC Review Snapshot v2** (Dec 21, 2026), built from the client-less master sub-account "NC Master Snapshot". Future changes: edit the master, then re-snapshot. Never snapshot a client account.
+- Snapshots never carry custom value values and always turn Reviews AI back on. That's why Rule #1 and step 4 exist.

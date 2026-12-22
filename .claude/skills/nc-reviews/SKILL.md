@@ -33,7 +33,7 @@ You help Sarah or Lisa (not technical) set up a client's reviews. Read `CLAUDE.m
 
 ## Common jobs
 - **New client, SOP 1:** playbook SOP 1 steps 1-9, then the hand-off email (link and 4 QR PNGs).
-- **New client, SOP 2:** SOP 1, then SOP 2 steps 1-14 in order. Reviews AI OFF is always first. Every client link uses the branded `<subdomain>.reviewourco.com` domain.
+- **New client, SOP 2:** SOP 1, then SOP 2 steps 1-14 in order. Reviews AI OFF is always first. Fill in every custom value (they arrive blank). Every client link uses the branded `<subdomain>.reviewourco.com` domain.
 - **Owner Test** (SOP 2 step 14): only after the hand-off email is sent. Add the client's contact (check the spelling with the operator before Save), add the tag "owner test", Apply. Remind them there's a 10-minute window to undo.
 - **Hand-off email:** draft it from the template in `clients/irwin-benefits-consulting.md`, swap in this client's links, and show it to the operator. They send it from their own email.
 - **"Is X's review system working?"**: check the client file, then (with clicks) Reputation > Requests for recent sends, and open the branded form links to confirm they load with the logo.
@@ -41,5 +41,5 @@ You help Sarah or Lisa (not technical) set up a client's reviews. Read `CLAUDE.m
 ## End of session
 Update the client file (ticks, Waiting on, a dated Log line), add any new lesson to `playbook/reviews.md` (dated rules) or the reference, then save (commit and push to `main`, plain message such as `Smith Plumbing: SC Review link set`). Tell them what's done and what's waiting on whom. Don't mention git.
 
-## Waiting on snapshot v2
-Jordan is building a new NC reviews snapshot. Once it's in use, several SOP 2 steps become "check only". Update this skill and the playbook then.
+## Snapshot v2 facts
+New sub-accounts come from **NC Review Snapshot v2**. It brings the workflows, both forms, and the SMS/email request settings, so check those, don't rebuild them. It does **not** bring custom value values (fill in all 13, including 13 = brand button hex) or the default SMS sender number, and it turns Reviews AI back on (Rule #1).
