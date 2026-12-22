@@ -90,7 +90,7 @@ Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account (made fro
    - 03 Nifty URL (see step 5)
    - 04 owner first name
    - 05 business name
-   - 06 `reviewourco.com` (or the client's own domain)
+   - 06 `reviewourco.com` (every new client, even if they have their own domain; Jordan, Dec 21)
    - 07 `0`
    - 08 `No`
    - 09 blank
@@ -108,7 +108,7 @@ Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account (made fro
    - Set the button to the brand color. **STOP** before the top **Save**. GHL then shows an "Alert! Third-party scripts" box: click **Proceed** (our header is only an image and text).
    - Open the branded form link and check the logo shows.
    - Its link = `https://<subdomain>.reviewourco.com/widget/form/<id>`, not link.nearbycalls.com. Put it in SC Review's Redirect URL (SOP 1, step 5).
-7. **Email sending domain:** Agency view > Settings > Email Services > Sub-account Settings > pencil > LeadConnector, domain **mail.reviewourco.com**. **STOP** before Save. Clients without their own domain send as "Review Us"; Jordan says that's fine.
+7. **Email sending domain:** Agency view > Settings > Email Services > Sub-account Settings > pencil > LeadConnector, domain **mail.reviewourco.com** for every new client, even ones with their own domain (Jordan, Dec 21). **STOP** before Save. Emails come from "Review Us"; Jordan says that's fine.
 8. **Reputation > Settings > SMS Requests and Email Requests** (check every client):
    - Send Immediately. Repeat every **3 Days**, max retries **2**. The snapshot ships with 1 day, so fix it. These auto-save.
    - Nifty image on the **first text only**: Follow Ups #1-#3 have "Request with Image" OFF.
@@ -163,6 +163,7 @@ Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account (made fro
 - 2026-12-17: Reviews AI OFF first. No review filter unless the client wants it. AI replies always need human approval. Custom "Google" source for every client.
 - 2026-12-21: 3 days, max 2 retries. Nifty image on the first text only. Opt someone out: Reputation > Requests > search > **Stop** (SMS/email).
 - 2026-12-21: Every sub-account gets a Branded Domain (watch for the phone glitch). Every link we give the client or their customers uses it. Put a 10-minute safety wait before actions in tag-triggered workflows. Timing in client emails stays generic.
+- 2026-12-21: Every new sub-account sends email from mail.reviewourco.com (custom value 06 = reviewourco.com), whether or not the client has their own domain.
 - 2026-12-21: The Internal Feedback Form needs a logo header like the enrollment form (Cody's was missing it).
 - 2026-12-21: Unsaved GHL workflow-builder work is lost if the tab navigates away. Save early. GHL lists can be stale, so reload, or use Search on the Workflows list.
 

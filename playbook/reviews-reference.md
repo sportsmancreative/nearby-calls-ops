@@ -166,7 +166,7 @@ Only change the VALUE column. Never touch Name, Folder or Key. Example of finish
 ## Email sending domain (agency level) — Jordan, Dec 17
 1. In the sub-account, click the account switcher (top of left menu) > "Switch to Agency View" (screen 54).
 2. Settings (bottom left) > Email Services (55) > top tab "Sub-account Settings" (56).
-3. Pencil icon at far right of the client's row > Provider stays "Leadconnector" > Domain dropdown = mail.reviewourco.com (57) [or the client's own connected domain, if they have one].
+3. Pencil icon at far right of the client's row > Provider stays "Leadconnector" > Domain dropdown = mail.reviewourco.com (57) [UPDATE Dec 21, Jordan: mail.reviewourco.com for EVERY new client, even if they have their own domain].
 4. STOP: human OK > Save. Toast "Successfully Updated Domain", row shows the domain (58).
 Custom value 06 must match: reviewourco.com (the part after mail.).
 Note: Accura Tax has "Email Verification" toggled ON in this table; others OFF. Not part of Jordan's steps; ask before changing.
