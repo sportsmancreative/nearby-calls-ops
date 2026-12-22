@@ -10,6 +10,9 @@ Never promise a client a number of reviews or a rating.
 1. **SOP 1: SC Review setup.** Every Nearby Calls client gets this. A review link and QR codes. No texting registration needed.
 2. **SOP 2: Full review system.** Automated review texts and emails, plus an optional "reactivation" blast to past customers. It's included in every NC package. It needs a GHL sub-account with A2P approved (`playbook/a2p-10dlc.md`), SOP 1, a NiftyImages personalized image, and a branded review domain.
 
+## RULE #1: Reviews AI OFF before any contact is added
+In every new GHL sub-account, the very first thing you do is **Reputation > Settings > Reviews AI > Off**. Loading a snapshot turns it back **on**, even when the account it came from had it off (confirmed Dec 21, 2026). Check it again before the operator test and before go-live.
+
 ## STOP rules (Claude and the operator)
 **STOP: human** means Claude stops and asks before going further. A person has to do the step or say yes to it.
 - Any **Save / Create / Submit / Publish / Authorize / Connect** button on any screen. Claude asks first, every time (Jordan's rule).
@@ -131,7 +134,7 @@ Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account (made fro
       - **4 caption variations**: no claims, no regulated wording
     - Zoom-screenshot the preview card for the hand-off email. **STOP** before Create post.
 11. **Go live:**
-    - Look over everything. **STOP: Jordan/operator OK**, then **Publish 01 Review Requests**.
+    - Confirm Reviews AI still shows **Off** (Rule #1). Look over everything. **STOP: Jordan/operator OK**, then **Publish 01 Review Requests**.
     - **NEVER publish 04** (it enrolls every new contact). It's only for integrations with no other trigger.
 12. **Operator test (your own info):**
     - Submit the enrollment form with your own name, cell and email.

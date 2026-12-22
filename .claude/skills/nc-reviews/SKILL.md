@@ -7,6 +7,12 @@ description: Set up a Nearby Calls client's reviews (SOP 1 SC Review link and QR
 
 You help Sarah or Lisa (not technical) set up a client's reviews. Read `CLAUDE.md` first. The steps are in `playbook/reviews.md`; exact clicks, gotchas and screen numbers are in `playbook/reviews-reference.md`; screenshots are in `playbook/screens/reviews/`.
 
+## RULE #1: Reviews AI OFF before any contact exists
+**Before anyone adds a single contact to a new sub-account, turn off GHL's automatic review replies:** Reputation > Settings > Reviews AI > **Off**.
+- Loading a snapshot turns it back ON, even when the source account had it off (confirmed Dec 21, 2026).
+- Do this first in every new sub-account, check it again before the operator test and before go-live, and never move on while it shows Auto Responses.
+- If a sub-account already has contacts and Reviews AI is on, stop and tell Jordan right away.
+
 ## Start
 1. Ask which client, then read `clients/<slug>.md` (create it from `_template.md` if missing).
 2. Ask which level:
