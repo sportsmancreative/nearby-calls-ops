@@ -39,7 +39,7 @@ You help Sarah or Lisa (not technical) set up a client's reviews. Read `CLAUDE.m
 - **"Is X's review system working?"**: check the client file, then (with clicks) Reputation > Requests for recent sends, and open the branded form links to confirm they load with the logo.
 
 ## End of session
-If Claude in Chrome is connected, add or update the pinned "Review links" note on the client's contact in the SC GHL account (see the playbook section "Pinned Review links note"), plus a dated session note. Ask before each Save.
+If Claude in Chrome is connected, add or update the pinned "Review links" note on the client's contact in the SC GHL account (see the playbook section "Pinned Review links note"), plus a dated session note. Save and pin these without asking (Jordan, Dec 29: notes are the one exception).
 Update the client file (ticks, Waiting on, a dated Log line), add any new lesson to `playbook/reviews.md` (dated rules) or the reference, then save (commit and push to `main`, plain message such as `Smith Plumbing: SC Review link set`). Tell them what's done and what's waiting on whom. Don't mention git.
 
 ## Snapshot v2 facts
