@@ -68,8 +68,7 @@ SC Review = app.screview.com (white-label). Reference: "SOP 1" through "QR codes
    - We never auto-post an AI reply. **STOP** before Save. Don't click "Old Reviews".
 8. **QR codes:**
    - Review Tools > QR Codes > Create. Name it "Main" and keep the defaults. **STOP** before Save.
-   - Download the PNG versions: Standard, With Google Logo, Modern, Minimal.
-   - Save them to Google Drive > Customers > <client> > "Review Request QR Codes".
+   - Download the PNG versions (Standard, With Google Logo, Modern, Minimal) to attach to the hand-off email. Don't save them anywhere else: if anyone needs a QR code later, grab it straight from SC Review (Jordan, Dec 29).
 9. **Hand-off email (SOP 1-only clients):** the review link plus the 4 QR PNGs (all go to the same place; they're just different designs). **STOP: human** sends it.
 
 ---
@@ -160,7 +159,7 @@ Do SOP 1 first. GHL = app.nearbycalls.com, in the client's sub-account, made fro
     - **Tagged the wrong person?** You have 10 minutes. Remove them from "08. Owner Test" (from the workflow, or contact > Actions), then remove the tag.
 
 ## Pinned "Review links" note (every client, Claude does it)
-At the end of setup, Claude adds a pinned note to the client's contact in the **SC GHL account** (app.sportsmancreative.com) with the SC Review link, the Google Drive link to the QR codes, where to re-download them in SC Review, and the branded enrollment form link (SOP 2). Clients lose these and ask again; grab them from that note. Claude saves and pins it without asking: notes are the one exception to the ask-before-Save rule (Jordan, Dec 29, 2026).
+At the end of setup, Claude adds a pinned note to the client's contact in the **SC GHL account** (app.sportsmancreative.com) with the SC Review link, where to download the QR codes in SC Review, and the branded enrollment form link (SOP 2). Clients lose these and ask again; grab them from that note. Claude saves and pins it without asking: notes are the one exception to the ask-before-Save rule (Jordan, Dec 29, 2026).
 
 ## Rules learned (dated)
 - 2026-12-17: Reviews AI OFF first. No review filter unless the client wants it. AI replies always need human approval. Custom "Google" source for every client.
